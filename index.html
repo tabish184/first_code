@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chinar Quantum A.I</title>
+    <style>
+      :root {
+        --bg-1: #060816;
+        --bg-2: #101a3d;
+        --accent: #7c6cff;
+        --accent-2: #14d8ff;
+        --text: #f5f7ff;
+        --muted: #b7bede;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(20, 216, 255, 0.18), transparent 28%),
+          radial-gradient(circle at bottom right, rgba(124, 108, 255, 0.25), transparent 30%),
+          linear-gradient(135deg, var(--bg-1), var(--bg-2));
+        overflow: hidden;
+      }
+
+      body::before,
+      body::after {
+        content: "";
+        position: absolute;
+        width: 360px;
+        height: 360px;
+        border-radius: 50%;
+        filter: blur(90px);
+        opacity: 0.5;
+        animation: float 10s ease-in-out infinite alternate;
+      }
+
+      body::before {
+        background: rgba(20, 216, 255, 0.35);
+        top: -80px;
+        left: -100px;
+      }
+
+      body::after {
+        background: rgba(124, 108, 255, 0.35);
+        bottom: -80px;
+        right: -100px;
+        animation-duration: 12s;
+      }
+
+      .card {
+        position: relative;
+        z-index: 1;
+        width: min(92vw, 700px);
+        padding: 42px 34px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(8, 12, 28, 0.72);
+        backdrop-filter: blur(20px);
+        border-radius: 24px;
+        box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+        text-align: center;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 8px 14px;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #dfe8ff;
+        background: linear-gradient(90deg, rgba(124, 108, 255, 0.25), rgba(20, 216, 255, 0.2));
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        margin: 0 0 14px;
+        font-size: clamp(2rem, 5vw, 3.3rem);
+        line-height: 1.08;
+        letter-spacing: 0.02em;
+        background: linear-gradient(90deg, #ffffff, #8be4ff 40%, #a79dff 85%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .subtitle {
+        margin: 0 auto 24px;
+        max-width: 560px;
+        font-size: 1rem;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .creator {
+        margin-top: 18px;
+        font-size: 1.05rem;
+        color: #e9ecff;
+        font-weight: 600;
+      }
+
+      .glow {
+        display: inline-block;
+        margin-top: 10px;
+        width: 110px;
+        height: 4px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--accent-2), var(--accent));
+        box-shadow: 0 0 18px rgba(20, 216, 255, 0.45);
+      }
+
+      @keyframes float {
+        from {
+          transform: translate(0, 0) scale(1);
+        }
+        to {
+          transform: translate(40px, -30px) scale(1.08);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="badge">Premium Digital Experience</div>
+      <h1>Chinar Quantam A.I</h1>
+      <p class="subtitle">A modern, polished landing page with elegant gradients and a premium futuristic feel.</p>
+      <div class="glow"></div>
+      <p class="creator">created by : Tabish Javid</p>
+    </main>
+  </body>
+</html>
